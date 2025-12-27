@@ -1,0 +1,50 @@
+StatusCode        : 200                                                                 
+StatusDescription : OK                                                                  
+Content           :                                                                     
+                    <!DOCTYPE html>
+                    <html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+                    <head>
+                      <style>
+                        /* Hide Cookiebot branding as soon as page loads */
+                        #CybotCookiebotDialogHeader,
+                        #CybotCookiebo...
+RawContent        : HTTP/1.1 200 OK
+                    X-Drupal-Dynamic-Cache: HIT
+                    Link: <https://www.helsinki.fi/assets/drupal/styles/linkbox_image_1 
+                    6_10_mobile/s3/media-image/e-h_uudetproffat2.png.webp?itok=njsBzrL4 
+                    >; rel="preconnect";...
+Forms             : {}
+Headers           : {[X-Drupal-Dynamic-Cache, HIT], [Link, <https://www.helsinki.fi/ass
+                    ets/drupal/styles/linkbox_image_16_10_mobile/s3/media-image/e-h_uud 
+                    etproffat2.png.webp?itok=njsBzrL4>; rel="preconnect"; as="image",<h 
+                    ttps://www.helsinki.fi/assets/drupal/styles/hero_image_tablet/s3/me 
+                    dia-image/HY_Z6A4077_lowres_1920x1200_cropped_restricted-use.jpg.we 
+                    bp?itok=FNyq9_BL>; rel="preload"; as="image"; fetchpriority="high"] 
+                    , [Content-language, en], [X-Content-Type-Options, nosniff]...}     
+Images            : {}
+InputFields       : {@{innerHTML=; innerText=; outerHTML=<INPUT id=pid-145767 type=hidd 
+                    en value=145767 name=pid>; outerText=; tagName=INPUT; id=pid-145767 
+                    ; type=hidden; value=145767; name=pid}}
+Links             : {@{innerHTML=Skip to main content ; innerText=Skip to main content 
+                    ; outerHTML=<A class="visually-hidden focusable" href="#main-conten 
+                    t">Skip to main content </A>; outerText=Skip to main content ; tagN 
+                    ame=A; class=visually-hidden focusable; href=#main-content}, @{inne 
+                    rHTML=News ; innerText=News ; outerHTML=<A href="/en/news" data-men 
+                    u-link-id="0bda75ab91f8bad1d33de860414b7b17">News </A>; outerText=N 
+                    ews ; tagName=A; href=/en/news; data-menu-link-id=0bda75ab91f8bad1d 
+                    33de860414b7b17}, @{innerHTML=<HY-ICON size="10" icon="hy-icon-care 
+                    t-right"></HY-ICON><SPAN>News and press releases </SPAN>; innerText 
+                    =News and press releases ; outerHTML=<A class=hy-desktop-menu__pane 
+                    l-link href="/en/news/news-and-press-releases" target=_self><HY-ICO 
+                    N size="10" icon="hy-icon-caret-right"></HY-ICON><SPAN>News and pre 
+                    ss releases </SPAN></A>; outerText=News and press releases ; tagNam 
+                    e=A; class=hy-desktop-menu__panel-link; href=/en/news/news-and-pres 
+                    s-releases; target=_self}, @{innerHTML=<HY-ICON size="10" icon="hy- 
+                    icon-caret-right"></HY-ICON><SPAN>War in Ukraine </SPAN>; innerText 
+                    =War in Ukraine ; outerHTML=<A class=hy-desktop-menu__panel-link hr 
+                    ef="/en/news/war-ukraine" target=_self><HY-ICON size="10" icon="hy- 
+                    icon-caret-right"></HY-ICON><SPAN>War in Ukraine </SPAN></A>; outer 
+                    Text=War in Ukraine ; tagName=A; class=hy-desktop-menu__panel-link; 
+                     href=/en/news/war-ukraine; target=_self}...}
+ParsedHtml        : System.__ComObject
+RawContentLength  : 386994
